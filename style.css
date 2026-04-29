@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+ul{
+    padding: 5px 8px;
+  
+}
+
+header{
+    background-color: #D45D37;
+    color: whitesmoke;
+    text-align: center;
+    padding: 4px;
+}
+
+/*NAVIGATION STYLES*/
+nav{
+    border-bottom: 4px solid #D45D37;
+    display: flex;
+    justify-content: space-around;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+nav > button{
+    background-color: black;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 40px;
+    margin: 5px;
+    
+}
+.abtme:hover{
+    background-color: #D45D37;
+    color: white;
+}
+.abtme{
+   font-size: large;
+   border: 1px solid #D45D37;
+    font-family: 'Times New Roman', Times, serif;
+}
+a{
+    text-decoration: none;
+    color: rgb(165, 12, 12);
+    font-size: 18px;
+}
+nav>ul>li:hover{
+    border-bottom: #0d0d0e solid 2px;
+    a{
+        color: #b3110b;
+    }
+}
+nav>button:hover{
+    background-color: #D45D37;
+    color: white;
+}
+/*HERO STYLES*/
+.hero{
+    display: flex;
+    justify-content: space-around;
+    padding: 150px;
+}
+img{
+    padding: 6px 4px;
+    height: 40vh;
+    border: 3px dashed #D45D37;
+    border-radius: 60px;
+    margin-top: -50px;
+}
+.location{
+    display: flex;
+    color: grey;
+    width: 100%;
+    margin: 2px;
+}
+.locations{
+     margin-top: -90px;
+    flex-direction: column;
+    gap: 12px;
+}
+.hero>aside>h1{
+    font-size: 62px;
+    margin: 16px;
+    border-left: 3px solid #D45D37;
+    border-width: 8px;
+    padding-left: 12px;
+    span{
+        color:#D45D37;
+        font-style:italic;
+    }
+}
+.hero>aside>p{
+    margin: 16px;
+    color:gray;
+
+}
+.content>aside>h1{
+    font-size: 62px;
+    margin: 16px;
+    border-left: 3px solid #D45D37;
+    border-width: 8px;
+    padding-left: 12px;
+    span{
+        color:#D45D37;
+        font-style:italic;
+    }
+}
+.cta{
+    display: flex;
+    gap:12px;
+    button{
+        padding: 10px 20px;
+        border: 1px solid grey;
+        border-radius: 40px;
+
+    }
+}
+.cta>button:first-child{
+    background-color: black;
+    color: aliceblue;
+    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+}
+.cta>button:first-child:hover{
+    background-color: rgb(197, 194, 194);
+       font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.continer{
+   
+   /*height: 0vh;
+    background-image: url(pix.jpg);*/
+    background-position: center;
+    background-repeat:no-repeat;
+    padding: auto;
+}
+title{
+    font: bold;
+    font-style: italic;
+    font-display: block;
+    text-align: center;
+    color:#D45D37;
+}
+
+footer{
+    /*padding: 20px;*/
+    background-color: #D45D37;
+    text-align: center;
+    color:antiquewhite;
+    border-width: 10px;
+    font-size: large;
+}
+button:hover{
+    background-color: #D45D37;
+    color: white;
+}
+button{
+    padding: 10px ;
+    border: 1px solid grey;
+    font-family: 'Courier New', Courier, monospace;
+}
+.content{
+    margin-top: 5px;
+    padding: 140px;
+    font-size: larger;
+    text-align: justify;
+   
+}
+
+label {
+        display: block;
+        font-weight: bold;
+        font-style: italic;
+        margin-bottom: 5px;
+        border-radius: 20px;
+    }
+    input[type="text"],
+    input[type="password"] {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+       
+    }
+    input[type="submit"] {
+        width: 100%;
+        padding: 10px;
+        background-color: #007BFF;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+    input[type="submit"]:hover {
+        background-color: #344c68;
+     
+    }
+    
+    button{
+        padding: 10px 20px;
+        border: 1px solid grey;
+        border-radius: 40px;
+        font-family: 'Courier New', Courier, monospace;
+        margin-right: 20px;
+    }
+    .content h3{
+            width: 60%;
+       h4{
+            font-size: 24px;
+            color: #300c0c;
+        }
+    }
+    .content {
+        margin-top: -80px;
+        color: #300c0c;
+    }
+    
+    .container p{
+        margin: 10px 0;
+        color: #300c0c;
+    }
+    .contact-info{
+        padding: 50px 30px;
+        
+        h4{
+            font-size: 24px;
+            color: #300c0c;
+        }
+    }
+    h1{
+        color: #D45D37;
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+    

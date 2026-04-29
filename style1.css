@@ -1,0 +1,71 @@
+ body {
+            font-family:'Courier New', Courier, monospace;
+            background: #f4f4f4;
+            }
+        .container {
+            max-width: 600px;
+            margin: 60px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .container h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        form {
+        padding: 20px 15px;
+        /*width: 420px;*/
+        border-radius: 24px;
+        /*background-color: #f5eaea;*/
+                   margin-top: 10px;
+                   input{
+                    background-color: aliceblue;
+                    box-shadow: #f4f4f4 0px 1px 2px, #f4f4f4 0px 2px 4px, #f4f4f4 0px 4px 8px, #f4f4f4 0px 8px 16px ;
+                    width: 100%;
+                    padding: 8px;
+                   }
+    }
+           input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 1px;
+        }
+
+        .btnm {
+            width: 100%;
+            padding: 12px;
+            background: #007BFF;
+            color: white;
+            border: 4px solid #007BFF;
+            border-radius: 5px;
+            /*font-size: 16px;*/
+            cursor: pointer;
+        }
+
+        .btnm:hover {
+            background: #0056b3;
+        }
+        .contact-info {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .contact-info p {
+            margin: 5px 0;
+        }
+        .socials {
+            margin-top: 15px;
+            text-align: center;
+        }
+        .socials a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #3d0202;
+        }
+         .socials a:hover {
+            color: #082397;
+         }
